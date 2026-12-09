@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function convert(){
+            const Celsius = document.getElementById("dc");
+           const fohren = document.getElementById("fh");
+            fohren.value=Celsius.value*9/5+32;
+        }
+
+        function reverse(){
+             const fohren = document.getElementById("fh");
+             const Celsius = document.getElementById("dc");
+             Celsius.value = (fohren.value-32)*5/9;
+        }
+    </script>
+    <style>
+        div{
+           text-align: center;  
+           border: solid black 2px;  
+           padding: 10px;
+           margin:20px;
+           background-color:yellowgreen;
+        }
+        h2{
+            display: inline;
+        }
+        input{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Temperature Convertor</h1>
+    <input type="number" placeholder="Degree Celsius" oninput="convert()" id="dc">
+    <h2>=</h2>
+    <input type="number" placeholder="Fahrenheit" oninput="reverse()" id="fh">
+    </div>
+</body>
+</html>

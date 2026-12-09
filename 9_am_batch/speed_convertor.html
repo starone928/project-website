@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>speed</title>
+    <script>
+        function KiloMeter(){
+            const kime=document.getElementById("km");
+            const mil=document.getElementById("ml");
+            mil.value=kime.value/1.6;
+        }
+        function Miles(){
+            const kime=document.getElementById("km");
+            const mil=document.getElementById("ml");
+            kime.value=mil.value*1.6
+        }
+    </script>
+    <style>
+        div{
+            text-align: center;
+        }
+        h2{
+            display: inline;
+        }
+        input{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Speed Convertor</h1>
+        <input type="number" id="km" oninput="KiloMeter()">
+        <h2>=</h2>
+        <input type="number" id="ml" oninput="Miles()">
+    </div>
+</body>
+
+</html>

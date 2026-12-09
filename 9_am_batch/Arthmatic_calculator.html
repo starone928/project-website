@@ -1,0 +1,108 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function add(){
+            res.value=+fn.value+ +sn.value;
+        }
+        function sub(){
+            res.value=fn.value - sn.value;
+        }
+        function multi(){
+            res.value=fn.value * sn.value;
+        }
+        function div(){
+            res.value=fn.value / sn.value;
+        }
+        function modu(){
+            res.value=fn.value % sn.value;
+        }
+        function pow(){
+            res.value=fn.value ** sn.value;
+        }
+        
+    </script>
+</head>
+<body>
+    <div align="center">
+        <h2>Arthmatic Calculator</h2>
+        <input type="number" id="fn" placeholder="First Number"> <br/>
+        <input type="number" id="sn" placeholder="Second Number"> <br/>
+        <input type="text" id="res" placeholder="Result" readonly> <br/> 
+        <button onclick="add()">+</button>
+        <button onclick="sub()">-</button>
+        <button onclick="multi()">*</button>
+        <button onclick="div()">/</button>
+        <button onclick="modu()">%</button>
+        <button onclick="pow()">^</button>
+
+    </div>
+</body>
+</html> -->
+
+
+
+<!-- 
+another way -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+       function add(){
+        const firstn =document.getElementById("fn").value;
+        const secondn =document.getElementById("sn").value;
+        const result =document.getElementById("res");
+        result.value=+firstn + +secondn;
+       }
+       function sub(){
+        const firstn =document.getElementById("fn").value;
+        const secondn =document.getElementById("sn").value;
+        const result =document.getElementById("res");
+        result.value=firstn - secondn;
+       }
+        function multi(){
+        const firstn =document.getElementById("fn").value;
+        const secondn =document.getElementById("sn").value;
+        document.getElementById("res").value= firstn * secondn;
+       }
+        function div(){
+            const firstn=document.getElementById("fn").value;
+            const secondn=document.getElementById("sn").value;
+            document.getElementById("res").value= firstn / secondn;
+        }
+        function modu(){
+            const firstn=document.getElementById("fn").value;
+            const secondn=document.getElementById("sn").value;
+            document.getElementById("res").value= firstn % secondn;
+        }
+        function pow(){
+            const firstn=document.getElementById("fn").value;
+            const secondn=document.getElementById("sn").value;
+            document.getElementById("res").value= firstn ** secondn;
+        }
+    </script>
+</head>
+<body>
+    <div align="center">
+        <h2>Arthmatic Calculator</h2>
+        <input type="number" id="fn" placeholder="First Number"> <br/>
+        <input type="number" id="sn" placeholder="Second Number"> <br/>
+        <input type="text" id="res" placeholder="Result" readonly> <br/> 
+        <button onclick="add()">+</button>
+        <button onclick="sub()">-</button>
+        <button onclick="multi()">*</button>
+        <button onclick="div()">/</button>
+        <button onclick="modu()">%</button>
+        <button onclick="pow()">^</button>
+
+    </div>
+</body>
+</html>

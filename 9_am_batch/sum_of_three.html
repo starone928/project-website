@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+       function add(){
+        var fn=document.getElementById("nuone").value;
+        var sn=document.getElementById("nutwo").value;
+        var tn=document.getElementById("nuthree").value;
+        var result=document.getElementById("res");
+        result.value=+fn + +sn + +tn;
+
+       }
+    </script>
+</head>
+<body>
+    <div oninput="add()" >
+        <input type="number" id="nuone" >
+        <span>+</span>
+        <input type="number" id="nutwo" >
+        <span>+</span>
+        <input type="number" id="nuthree">
+        <span>=</span>
+        <input type="number" id="res" >
+    </div>
+</body>
+</html>
