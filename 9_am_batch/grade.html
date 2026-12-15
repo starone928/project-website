@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grade</title>
+    <link rel="stylesheet" href="grade.css">
+    <script src="grade.js"></script>
+</head>
+
+<body>
+    <table>
+        <caption><h2>Marks Report</h2></caption>
+        <tr>
+            <th>Roll No</th>
+            <td><input type="number" id="rno"></td>
+        </tr>
+        <tr>
+            <th>Name</th>
+            <td><input type="text" id="sna"></td>
+        </tr>
+        <tr>
+            <th>Marks:</th>
+        </tr>
+        <tr>
+            <th>HTML</th>
+            <td><input type="number" id="html" maxlength="3"></td>
+        </tr>
+        <tr>
+            <th>CSS</th>
+            <td><input type="number" id="css" maxlength="3"></td>
+        </tr>
+        <tr>
+            <th>Java Script</th>
+            <td><input type="number" id="js" maxlength="3"></td>
+        </tr>
+        <tr>
+            <th>Bootstrap</th>
+            <td><input type="number" id="bs" maxlength="3"></td>
+        </tr>
+        <tr class="result">
+            <td colspan="2"> <button onclick="getResult()">Get Result</button></td>
+        </tr>
+        <tr  class="final">
+            <td colspan="2" >
+                <output id="total"></output>
+                <output id="average"></output>
+                <output id="grade"></output>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

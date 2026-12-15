@@ -1,0 +1,176 @@
+body {
+  background: #d8d1d7d3;
+  margin: 0px;
+}
+
+@keyframes colors {
+  0% {
+    color: red;
+  }
+
+  100% {
+    color: green;
+  }
+
+  
+}
+
+.navbar a {
+  animation-name: colors;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+.navbar {
+
+  font-size: large;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+  padding: 10px;
+  text-align: left;
+
+}
+
+
+@keyframes colorchange {
+  from {
+    background: red;
+  }
+
+  to {
+    background: rgb(235, 12, 157);
+  }
+}
+
+.header {
+  animation-name: colorchange;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-duration: alternate;
+
+  margin-bottom: 0px;
+  padding: 00px 0 00px 10px;
+}
+
+.header h1 {
+  text-align: center;
+  background-color: black;
+  width: 150px;
+  color: yellow;
+  font-weight: bold;
+  font-style: italic;
+  font-family: sans-serif;
+}
+
+
+.slogon {
+  text-align: center;
+  margin-bottom: 5%;
+  color: #580ed8;
+}
+
+.slogon div {
+  font-size: 3em;
+  font-family: tahoma;
+}
+
+.slogon div:first-letter {
+  background: yellow;
+  color: #000;
+  padding: 2px 8px;
+}
+
+.slogon p {
+  font-size: 18px;
+}
+
+
+.search {
+  background: #14ddef;
+  text-align: center;
+  color: #e59007;
+  padding: 30px 0;
+  margin-bottom: 5%;
+}
+
+.search div:first-child {
+  font-size: 1.5em;
+}
+
+.search div:nth-child(2) {
+  font-size: 20px;
+}
+
+.search div:last-child {
+  background: yellow;
+  display: inline-block;
+  border-radius: 15px;
+  padding-right: 10px;
+
+}
+
+input {
+  border: 0;
+  outline: 0;
+  border-radius: 12px;
+  background: #0c0c0c;
+  color: #FFF;
+  font-size: 18px;
+  padding: 0 10px;
+}
+
+
+.footer {
+  color: #b0da1a;
+  background: #080000;
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+  grid-template-rows: 400px 400px 400px 400px;
+
+  grid-gap: 10px;
+  width: 90%;
+  margin: auto;
+}
+
+.grid-box img {
+  width: 100%;
+  height: 320px;
+  border-radius: 6px;
+}
+
+.grid-box a {
+
+  color: #080000;
+  font-size: 130%;
+  text-decoration: none;
+}
+
+.grid-box a:hover {
+  color: rgb(238, 11, 170);
+}
+
+.grid-box div:last-child {
+  color: rgb(107, 13, 215);
+}
+
+::selection {
+  background: yellow;
+  color: black;
+}
+
+.grid-box .grid-item:hover {
+  transform: scale(1.05);
+}
+
+.grid-box .grid-item {
+  transition: 400ms;
+}

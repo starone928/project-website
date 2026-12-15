@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(0.5);
+                filter: blur(2px);
+            }
+
+            /* 100% {
+                transform: scale(0.5);
+            } */
+        }
+
+        h1 {
+            display: inline-block;
+            animation: heartbeat 500ms infinite;
+        }
+
+        @keyframes loading {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .d {
+            width: 200px;
+            height: 200px;
+            border: 20px solid blue;
+            border-top-color: cyan;
+            border-radius: 50%;
+            animation: loading 3s infinite linear;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Heartbeat</h1> <br>
+    <h1>💖</h1>
+
+    <h2>loading</h2>
+    <div class="d"> </div>
+
+</body>
+
+</html>

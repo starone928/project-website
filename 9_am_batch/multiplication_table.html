@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabel</title>
+    <script>
+        function printTable() {
+            let n, res;
+            n = +tn.value;
+            op.value = "";
+
+            if (!isNaN(n)) {
+                 for(let i=1; i<=20; i++)
+                 {
+                    res=n*i;
+                    op.innerHTML+=n+"*"+i+"="+res+"</br>";
+                 }
+            }else{
+                alert("Invalid Input")
+                tn.value=""; 
+                tn.focus();
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h3>Printing Multiplication table</h3>
+    <input type="text" placeholder="Table Number" id="tn">
+    <button onclick="printTable()">Print Tabel</button>
+    <br>
+    <output id="op"></output>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+
+<!-- Puts the starting value, condition, update together. Useful when you know how many times to repeat. -->
+<script>
+    for (let j = 1; j <= 20; j++) {
+        document.writeln(j);
+    }
+    //document.write(j);	err
+</script>
+
+
+<!-- Checks the condition before each repetition. It may run zero times. -->
+<script>                                       
+    let i = 1;
+    while (i <= 20) {
+        document.writeln(i);
+        i++;
+    }
+</script>
+
+
+<!-- Runs the code once before checking the condition, so it always runs at least once. -->
+<script>
+    let k = 1;
+    do {
+        document.writeln(k);
+        ++k;
+    } while (k <= 20);  
+</script>
+
+

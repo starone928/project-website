@@ -1,0 +1,24 @@
+h1{
+    background: linear-gradient(to right, green, yellow);
+    color: white;
+}
+.flex-box{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.flex-item{
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: 600ms;
+}
+.flex-item img{
+    width: 200px;
+    height: 200px;
+}
+.flex-item:hover{
+    transform: scale(1.08);
+}

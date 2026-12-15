@@ -1,0 +1,31 @@
+table {
+    background: bisque;
+    color: blue;
+    width: 340px;
+    margin: auto;
+
+}
+caption{
+    color: black;
+    text-decoration: 2px wavy underline;
+}
+input{
+    outline: none;
+    font-size: 18px;
+}
+th{
+    text-align: right;
+    font-size: 18px;
+}
+output{
+    color: rgb(232, 20, 20);
+    font-size: 18px;
+}
+.result{
+    text-align: center;
+}
+.final{
+    display: grid;
+    grid-column: auto;
+    text-align: right;
+}
